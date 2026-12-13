@@ -1,0 +1,15 @@
+== order #3161 S4-TRAIN-019 FAQ self-check ==
+run_at=2026-12-13T01:47:31Z
+json=docs\faq.json md=docs\faq.md
+
+[1/8] AC1 total questions == 32: PASS (total=32)
+[2/8] AC1 category split == 8/10/6/8: PASS [('close', 8), ('flow', 8), ('match', 10), ('secret', 6)]
+[3/8] AC2 5 fields non-empty (x32): PASS
+[4/8] AC3 mandatory coverage == 5/5: PASS
+[5/8] AC4 every answer <= 150 chars: PASS (max_chars=92)
+[6/8] ids unique, numbers 1..32: PASS
+[7/8] docs/faq.md sync (32 entries, 5 fields each): PASS
+[8/8] no secrets / placeholder text: PASS
+
+SUMMARY checks=8/8 char_log=docs\checks\faq-characters.log
+FAQ OK (total=32 categories=8/10/6/8 fields=5 max_chars=92 coverage=5/5)
